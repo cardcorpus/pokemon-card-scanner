@@ -44,7 +44,7 @@
      "number": "No. 233",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c11371",
+     "same_card": "c11384",
      "release": "r207",
      "artwork_group": "a3537",
      "release_date": "2001-04-26",
@@ -61,7 +61,7 @@
      "number": null,
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c24308",
+     "same_card": "c24324",
      "release": "r753",
      "artwork_group": "a4907",
      "release_date": "1996-10-15",
@@ -78,11 +78,11 @@
      "number": "No. 233",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c9558",
+     "same_card": "c9570",
      "release": "r157",
      "artwork_group": "a2479",
      "release_date": "2000-11-23",
-     "sim": 0.6653,
+     "sim": 0.6652,
      "picture": "https://img.cardcorpus.com/s1/960/2be7df8d56d8715a18f66db91e5834f4.avif"
     },
     {
@@ -95,11 +95,11 @@
      "number": null,
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c24309",
+     "same_card": "c24325",
      "release": "r753",
-     "artwork_group": "a4483",
+     "artwork_group": "a4484",
      "release_date": "1996-10-15",
-     "sim": 0.6346,
+     "sim": 0.6345,
      "picture": "https://img.cardcorpus.com/s1/960/096d433e03b6880e4957020577e14dde.avif"
     },
     {
@@ -122,7 +122,7 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9509408428631444
+    "confidence": 0.9509595026069255
    },
    "edition_stamp": 0.4297,
    "ecard_reverse": 0.261,
@@ -130,9 +130,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 973,
+    "inliers": 968,
     "scan_features": 3000,
-    "box_error": 0.03592706844210625
+    "box_error": 0.03584691509604454
    },
    "quality": "sure",
    "label": {
@@ -185,7 +185,7 @@
      "number": "189/182",
      "catalog": "english",
      "language": "en",
-     "same_card": "c8390",
+     "same_card": "c8402",
      "release": "r677",
      "artwork_group": "a1984",
      "release_date": "2023-11-03",
@@ -202,7 +202,7 @@
      "number": "105/086",
      "catalog": "english",
      "language": "en",
-     "same_card": "c14678",
+     "same_card": "c14693",
      "release": "r741",
      "artwork_group": "a727",
      "release_date": "2025-07-18",
@@ -219,7 +219,7 @@
      "number": "155/131",
      "catalog": "english",
      "language": "en",
-     "same_card": "c8298",
+     "same_card": "c8310",
      "release": "r703",
      "artwork_group": "a801",
      "release_date": "2025-01-17",
@@ -236,7 +236,7 @@
      "number": "027/131",
      "catalog": "english",
      "language": "en",
-     "same_card": "c1990",
+     "same_card": "c2000",
      "release": "r703",
      "artwork_group": "a1715",
      "release_date": "2025-01-17",
@@ -253,7 +253,7 @@
      "number": "1/107",
      "catalog": "english",
      "language": "en",
-     "same_card": "c10700",
+     "same_card": "c10713",
      "release": "r604",
      "artwork_group": "a971",
      "release_date": "2005-02-01",
@@ -263,11 +263,11 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.9732806144839072
+    "confidence": 0.9732805652922024
    },
    "verify": {
-    "english/paradox-rift/189": 0.5985,
-    "zh-hans/travel-theme-pack/098": -0.5985
+    "english/paradox-rift/189": 0.6059,
+    "zh-hans/travel-theme-pack/098": -0.6059
    },
    "numfit": {
     "027/131": -9.646,
@@ -285,9 +285,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 848,
-    "scan_features": 3000,
-    "box_error": 0.019926266744732857
+    "inliers": 839,
+    "scan_features": 3001,
+    "box_error": 0.019915666431188583
    },
    "quality": "sure",
    "label": {
@@ -357,7 +357,7 @@
      "number": "103/086",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c14679",
+     "same_card": "c14694",
      "release": "r888",
      "artwork_group": "a1496",
      "release_date": "2026-11-06",
@@ -374,7 +374,7 @@
      "number": "104/086",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c14680",
+     "same_card": "c14695",
      "release": "r888",
      "artwork_group": "a1652",
      "release_date": "2026-11-06",
@@ -408,7 +408,7 @@
      "number": "2807/07",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c3842",
+     "same_card": "c3852",
      "release": "r60",
      "artwork_group": "a1351",
      "release_date": "2026-02-06",
@@ -418,7 +418,7 @@
    ],
    "language_guess": {
     "language": "zh-Hans",
-    "confidence": 0.9600111885177101
+    "confidence": 0.9600085740158231
    },
    "numfit": {
     "003/012": -10.27,
@@ -436,9 +436,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 966,
+    "inliers": 967,
     "scan_features": 3000,
-    "box_error": 0.012823417782783508
+    "box_error": 0.012833395972847939
    },
    "quality": "sure",
    "label": {
@@ -491,7 +491,7 @@
      "number": "022/021",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c15627",
+     "same_card": "c15639",
      "release": "r350",
      "artwork_group": "a29",
      "release_date": "2025-09-05",
@@ -508,7 +508,7 @@
      "number": "027",
      "catalog": "english",
      "language": "en",
-     "same_card": "c15627",
+     "same_card": "c15639",
      "release": "r663",
      "artwork_group": "a29",
      "release_date": "2025-09-01",
@@ -525,7 +525,7 @@
      "number": "077/066",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c8543",
+     "same_card": "c8555",
      "release": "r151",
      "artwork_group": "a1374",
      "release_date": "2023-10-27",
@@ -542,7 +542,7 @@
      "number": "092/080",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c14244",
+     "same_card": "c14259",
      "release": "r304",
      "artwork_group": "a1597",
      "release_date": "2025-09-26",
@@ -559,7 +559,7 @@
      "number": "072/063",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c15256",
+     "same_card": "c15271",
      "release": "r346",
      "artwork_group": "a2215",
      "release_date": "2025-08-01",
@@ -569,11 +569,11 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.8001935929787224
+    "confidence": 0.8001921513225441
    },
    "verify": {
-    "japanese/mega-starter-set-mega-gengar-ex/022": 0.8073,
-    "english/me-black-star-promos/027": -0.8073
+    "japanese/mega-starter-set-mega-gengar-ex/022": 0.8067,
+    "english/me-black-star-promos/027": -0.8067
    },
    "numfit": {
     "022/021": -0.137,
@@ -593,9 +593,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 1178,
-    "scan_features": 3001,
-    "box_error": 0.022383587434887886
+    "inliers": 1162,
+    "scan_features": 3000,
+    "box_error": 0.02232455462217331
    },
    "quality": "sure",
    "label": {
@@ -648,7 +648,7 @@
      "number": "201/182",
      "catalog": "english",
      "language": "en",
-     "same_card": "c2599",
+     "same_card": "c2609",
      "release": "r677",
      "artwork_group": "a2001",
      "release_date": "2023-11-03",
@@ -665,7 +665,7 @@
      "number": "183/182",
      "catalog": "english",
      "language": "en",
-     "same_card": "c8383",
+     "same_card": "c8395",
      "release": "r677",
      "artwork_group": "a1802",
      "release_date": "2023-11-03",
@@ -682,7 +682,7 @@
      "number": "226/236",
      "catalog": "english",
      "language": "en",
-     "same_card": "c6234",
+     "same_card": "c6244",
      "release": "r737",
      "artwork_group": "a2693",
      "release_date": "2019-08-02",
@@ -699,7 +699,7 @@
      "number": "192/182",
      "catalog": "english",
      "language": "en",
-     "same_card": "c8538",
+     "same_card": "c8550",
      "release": "r677",
      "artwork_group": "a1440",
      "release_date": "2023-11-03",
@@ -716,7 +716,7 @@
      "number": "114/086",
      "catalog": "english",
      "language": "en",
-     "same_card": "c14521",
+     "same_card": "c14536",
      "release": "r569",
      "artwork_group": "a1992",
      "release_date": "2025-07-18",
@@ -726,7 +726,7 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.7843300503614219
+    "confidence": 0.7843327629383567
    },
    "numfit": {
     "106/086": -7.032,
@@ -745,9 +745,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 786,
-    "scan_features": 2997,
-    "box_error": 0.024902693927288055
+    "inliers": 792,
+    "scan_features": 2987,
+    "box_error": 0.024963054805994034
    },
    "quality": "sure",
    "label": {
@@ -800,7 +800,7 @@
      "number": "265/S-P",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c755",
+     "same_card": "c761",
      "release": "r490",
      "artwork_group": "a620",
      "release_date": "2019-11-01",
@@ -817,11 +817,11 @@
      "number": "013/070",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c5195",
+     "same_card": "c5205",
      "release": "r424",
      "artwork_group": "a2508",
      "release_date": "2021-01-22",
-     "sim": 0.7001,
+     "sim": 0.7002,
      "picture": "https://img.cardcorpus.com/s1/960/8df91c120e27a5e7240e142491560581.avif"
     },
     {
@@ -851,7 +851,7 @@
      "number": "060/414",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c5195",
+     "same_card": "c5205",
      "release": "r472",
      "artwork_group": "a2508",
      "release_date": "2021-12-17",
@@ -868,7 +868,7 @@
      "number": "001/004",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c3295",
+     "same_card": "c3305",
      "release": "r233",
      "artwork_group": "a698",
      "release_date": "2021-05-28",
@@ -878,18 +878,18 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9525666002125066
+    "confidence": 0.9525693068572672
    },
    "verify": {
-    "japanese/sword-shield-promos/265": 0.6764,
-    "english/swsh-black-star-promos/swsh286": -0.6764
+    "japanese/sword-shield-promos/265": 0.6744,
+    "english/swsh-black-star-promos/swsh286": -0.6744
    },
    "numfit": {
-    "001/004": -9.851,
-    "013/070": -9.257,
-    "031/053": -11.827,
-    "034/098": -10.242,
-    "044/070": -11.051,
+    "001/004": -9.844,
+    "013/070": -9.258,
+    "031/053": -11.829,
+    "034/098": -10.241,
+    "044/070": -11.05,
     "060/414": -18.114
    },
    "edition_stamp": 0.4142,
@@ -898,9 +898,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 759,
+    "inliers": 749,
     "scan_features": 3000,
-    "box_error": 0.019688434898853302
+    "box_error": 0.019732723012566566
    },
    "quality": "sure",
    "label": {
@@ -953,7 +953,7 @@
      "number": "293/217",
      "catalog": "english",
      "language": "en",
-     "same_card": "c15541",
+     "same_card": "c15555",
      "release": "r564",
      "artwork_group": "a1783",
      "release_date": "2026-01-30",
@@ -970,7 +970,7 @@
      "number": "192/182",
      "catalog": "english",
      "language": "en",
-     "same_card": "c8538",
+     "same_card": "c8550",
      "release": "r677",
      "artwork_group": "a1440",
      "release_date": "2023-11-03",
@@ -987,7 +987,7 @@
      "number": "183/182",
      "catalog": "english",
      "language": "en",
-     "same_card": "c8383",
+     "same_card": "c8395",
      "release": "r677",
      "artwork_group": "a1802",
      "release_date": "2023-11-03",
@@ -1004,7 +1004,7 @@
      "number": "066/064",
      "catalog": "english",
      "language": "en",
-     "same_card": "c3850",
+     "same_card": "c3860",
      "release": "r711",
      "artwork_group": "a636",
      "release_date": "2024-08-02",
@@ -1021,7 +1021,7 @@
      "number": "065/191",
      "catalog": "english",
      "language": "en",
-     "same_card": "c6617",
+     "same_card": "c6627",
      "release": "r726",
      "artwork_group": "a2494",
      "release_date": "2024-11-08",
@@ -1031,11 +1031,11 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.9655552947089789
+    "confidence": 0.9655553224380443
    },
    "verify": {
-    "english/ascended-heroes/293": 0.6924,
-    "japanese/mega-dream-ex/249": -0.6924
+    "english/ascended-heroes/293": 0.6927,
+    "japanese/mega-dream-ex/249": -0.6927
    },
    "numfit": {
     "017/192": -9.041,
@@ -1055,9 +1055,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 837,
+    "inliers": 845,
     "scan_features": 3000,
-    "box_error": 0.020388685166835785
+    "box_error": 0.020404228940606117
    },
    "quality": "sure",
    "label": {
@@ -1090,7 +1090,7 @@
     ]
    ],
    "conf": 0.753,
-   "back_sim": -0.0828,
+   "back_sim": -0.0827,
    "orient_p": 0.9946,
    "number_read": {
     "text": "152/131",
@@ -1110,7 +1110,7 @@
      "number": "152/131",
      "catalog": "english",
      "language": "en",
-     "same_card": "c8295",
+     "same_card": "c8307",
      "release": "r703",
      "artwork_group": "a1715",
      "release_date": "2025-01-17",
@@ -1127,7 +1127,7 @@
      "number": "194/167",
      "catalog": "english",
      "language": "en",
-     "same_card": "c2143",
+     "same_card": "c2153",
      "release": "r733",
      "artwork_group": "a1715",
      "release_date": "2024-05-24",
@@ -1144,7 +1144,7 @@
      "number": "145/131",
      "catalog": "english",
      "language": "en",
-     "same_card": "c8288",
+     "same_card": "c8300",
      "release": "r703",
      "artwork_group": "a1697",
      "release_date": "2025-01-17",
@@ -1161,7 +1161,7 @@
      "number": "10/101",
      "catalog": "english",
      "language": "en",
-     "same_card": "c10235",
+     "same_card": "c10248",
      "release": "r682",
      "artwork_group": "a2488",
      "release_date": "2013-08-14",
@@ -1179,33 +1179,33 @@
      "number": "144/156",
      "catalog": "english",
      "language": "en",
-     "same_card": "c13623",
+     "same_card": "c13637",
      "release": "r734",
      "artwork_group": "a1133",
      "release_date": "2018-02-02",
-     "sim": 0.6159,
+     "sim": 0.6158,
      "picture": "https://img.cardcorpus.com/s1/960/3560aef94bdebe6a78097bacaef1c6c5.avif"
     }
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.7997225961791764
+    "confidence": 0.7994777382334548
    },
    "verify": {
-    "english/prismatic-evolutions/152": 0.708,
-    "english/twilight-masquerade/194": -0.708
+    "english/prismatic-evolutions/152": 0.7085,
+    "english/twilight-masquerade/194": -0.7085
    },
    "numfit": {
-    "10/101": -6.897,
-    "121/094": -11.059,
-    "144/156": -8.859,
-    "145/131": -10.904,
+    "10/101": -6.91,
+    "121/094": -11.032,
+    "144/156": -8.846,
+    "145/131": -10.906,
     "152/131": -0.035,
     "181/189": -9.622,
-    "194/167": -10.648,
+    "194/167": -10.664,
     "224/191": -9.222,
-    "24/95": -10.576,
-    "241/191": -10.712
+    "24/95": -10.574,
+    "241/191": -10.703
    },
    "edition_stamp": 0.3895,
    "ecard_reverse": 0.2466,
@@ -1213,9 +1213,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 1363,
-    "scan_features": 3001,
-    "box_error": 0.03864247724413872
+    "inliers": 1357,
+    "scan_features": 3000,
+    "box_error": 0.03852728754281998
    },
    "quality": "sure",
    "label": {
@@ -1268,7 +1268,7 @@
      "number": "160/131",
      "catalog": "english",
      "language": "en",
-     "same_card": "c8303",
+     "same_card": "c8315",
      "release": "r703",
      "artwork_group": "a1735",
      "release_date": "2025-01-17",
@@ -1285,7 +1285,7 @@
      "number": "146/131",
      "catalog": "english",
      "language": "en",
-     "same_card": "c8289",
+     "same_card": "c8301",
      "release": "r703",
      "artwork_group": "a2988",
      "release_date": "2025-01-17",
@@ -1302,7 +1302,7 @@
      "number": "247/264",
      "catalog": "english",
      "language": "en",
-     "same_card": "c4621",
+     "same_card": "c4631",
      "release": "r628",
      "artwork_group": "a2415",
      "release_date": "2021-11-12",
@@ -1319,7 +1319,7 @@
      "number": "145/131",
      "catalog": "english",
      "language": "en",
-     "same_card": "c8288",
+     "same_card": "c8300",
      "release": "r703",
      "artwork_group": "a1697",
      "release_date": "2025-01-17",
@@ -1336,7 +1336,7 @@
      "number": "040/264",
      "catalog": "english",
      "language": "en",
-     "same_card": "c4512",
+     "same_card": "c4522",
      "release": "r628",
      "artwork_group": "a2416",
      "release_date": "2021-11-12",
@@ -1346,15 +1346,15 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.9623281496987897
+    "confidence": 0.9623282275748892
    },
    "pick": {
     "print": "english/prismatic-evolutions/160",
     "margin": 0.5354
    },
    "verify": {
-    "english/prismatic-evolutions/160": 0.705,
-    "english/twilight-masquerade/199": -0.705
+    "english/prismatic-evolutions/160": 0.7061,
+    "english/twilight-masquerade/199": -0.7061
    },
    "numfit": {
     "040/264": -11.16,
@@ -1373,9 +1373,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 1122,
-    "scan_features": 3000,
-    "box_error": 0.02677701786160469
+    "inliers": 1112,
+    "scan_features": 3001,
+    "box_error": 0.02688046544790268
    },
    "quality": "sure",
    "label": {

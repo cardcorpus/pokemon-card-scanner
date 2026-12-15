@@ -171,11 +171,14 @@ def bilinear(img, width, height):
         return below, np.minimum(below + 1, source - 1), weight
     x0, x1, wx = taps(width, img.shape[1])
     y0, y1, wy = taps(height, img.shape[0])
-    src = img.astype(np.float32)
-    top, bottom = src[y0], src[y1]
+    # only the source pixels the taps read are converted to floats: the same
+    # bytes as converting the whole photo, a fraction of the work
+    top, bottom = img[y0], img[y1]
+    f = lambda rows, cols: rows[:, cols].astype(np.float32)
+    tl, tr, bl, br = f(top, x0), f(top, x1), f(bottom, x0), f(bottom, x1)
     wx = wx[None, :, None]
-    upper = top[:, x0] + (top[:, x1] - top[:, x0]) * wx
-    lower = bottom[:, x0] + (bottom[:, x1] - bottom[:, x0]) * wx
+    upper = tl + (tr - tl) * wx
+    lower = bl + (br - bl) * wx
     out = upper + (lower - upper) * wy[:, None, None]
     return np.floor(out.astype(np.float64) + 0.5).astype(np.uint8)
 

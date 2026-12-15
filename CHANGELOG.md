@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.2 (15 December 2026)
+
+**Index.** Rebuilt from the dataset of 15 December 2026: 257,760
+pictures of 215,648 cards, among them its new cards and pictures.
+The models are unchanged; the corner reader knows the printed codes of the
+dataset's new sets.
+
+**Faster card crops.** Cutting each card out of the photo converts only the
+pixels it reads, with the same result as before.
+
 ## 1.2.1 (27 November 2026)
 
 **Index.** Rebuilt from the dataset of 27 November 2026: 256,216

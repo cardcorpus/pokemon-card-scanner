@@ -44,7 +44,7 @@
      "number": "23/64",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23754",
+     "same_card": "c23768",
      "release": "r640",
      "artwork_group": "a495",
      "release_date": "1999-06-16",
@@ -78,7 +78,7 @@
      "number": "7/64",
      "catalog": "english",
      "language": "en",
-     "same_card": "c17148",
+     "same_card": "c17161",
      "release": "r640",
      "artwork_group": "a495",
      "release_date": "1999-06-16",
@@ -124,7 +124,7 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.9509532579046593
+    "confidence": 0.9509536850730689
    },
    "pick": {
     "print": "english/jungle/23",
@@ -133,7 +133,7 @@
    "verify": {
     "english/jungle/23": 0.0,
     "english/base-set-2/12": -0.0,
-    "english/legendary-collection/32": -0.7163,
+    "english/legendary-collection/32": -0.7159,
     "english/jungle/7": -0.0
    },
    "numfit": {
@@ -152,9 +152,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 1032,
+    "inliers": 1040,
     "scan_features": 3000,
-    "box_error": 0.047073859721422195
+    "box_error": 0.047081559896469116
    },
    "quality": "sure",
    "label": {
@@ -207,7 +207,7 @@
      "number": "28/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23570",
+     "same_card": "c23584",
      "release": "r626",
      "artwork_group": "a530",
      "release_date": "1999-10-10",
@@ -225,7 +225,7 @@
      "number": "13/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c16301",
+     "same_card": "c16314",
      "release": "r626",
      "artwork_group": "a530",
      "release_date": "1999-10-10",
@@ -260,7 +260,7 @@
      "number": "41/115",
      "catalog": "english",
      "language": "en",
-     "same_card": "c13387",
+     "same_card": "c13401",
      "release": "r621",
      "artwork_group": "a1613",
      "release_date": "2005-08-01",
@@ -277,7 +277,7 @@
      "number": "210/236",
      "catalog": "english",
      "language": "en",
-     "same_card": "c6380",
+     "same_card": "c6390",
      "release": "r737",
      "artwork_group": "a1602",
      "release_date": "2019-08-02",
@@ -287,18 +287,18 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.9545934756128703
+    "confidence": 0.9545932707511501
    },
    "pick": {
     "print": "english/fossil/28",
     "margin": 0.049
    },
    "verify": {
-    "english/fossil/28": 0.0,
-    "english/fossil/13": -0.0,
-    "english/legendary-collection/16": -0.8337,
-    "english/secret-wonders/56": -0.8162,
-    "english/next-destinies/53": -0.8353
+    "english/fossil/28": 0.6066,
+    "english/fossil/13": -0.6066,
+    "english/legendary-collection/16": -0.8394,
+    "english/secret-wonders/56": -0.8309,
+    "english/next-destinies/53": -0.8334
    },
    "numfit": {
     "13/62": -5.531,
@@ -316,9 +316,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 718,
-    "scan_features": 2678,
-    "box_error": 0.05119730159640312
+    "inliers": 719,
+    "scan_features": 2690,
+    "box_error": 0.05104373022913933
    },
    "quality": "sure",
    "label": {
@@ -371,7 +371,7 @@
      "number": "31/64",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23762",
+     "same_card": "c23776",
      "release": "r640",
      "artwork_group": "a505",
      "release_date": "1999-06-16",
@@ -389,7 +389,7 @@
      "number": "15/64",
      "catalog": "english",
      "language": "en",
-     "same_card": "c17154",
+     "same_card": "c17167",
      "release": "r640",
      "artwork_group": "a505",
      "release_date": "1999-06-16",
@@ -406,7 +406,7 @@
      "number": "5/132",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23604",
+     "same_card": "c23618",
      "release": "r633",
      "artwork_group": "a162",
      "release_date": "2000-08-14",
@@ -423,7 +423,7 @@
      "number": "13/168",
      "catalog": "english",
      "language": "en",
-     "same_card": "c18885",
+     "same_card": "c18898",
      "release": "r580",
      "artwork_group": "a1279",
      "release_date": "2018-08-03",
@@ -440,9 +440,9 @@
      "number": "13/82",
      "catalog": "english",
      "language": "en",
-     "same_card": "c18028",
+     "same_card": "c18041",
      "release": "r729",
-     "artwork_group": "a4481",
+     "artwork_group": "a4482",
      "release_date": "2000-04-24",
      "sim": 0.6827,
      "picture": "https://img.cardcorpus.com/s1/960/6c19064fcef21d8408220bc8459f8dde.avif"
@@ -450,17 +450,17 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.9305147238749842
+    "confidence": 0.9305606638357043
    },
    "pick": {
     "print": "english/jungle/31",
     "margin": 0.072
    },
    "verify": {
-    "english/jungle/31": 0.3275,
-    "english/jungle/15": -0.3275,
-    "english/unbroken-bonds/8": -0.8488,
-    "english/paldean-fates/094": -0.8495
+    "english/jungle/31": 0.2961,
+    "english/jungle/15": -0.2961,
+    "english/unbroken-bonds/8": -0.8548,
+    "english/paldean-fates/094": -0.8538
    },
    "numfit": {
     "094/091": -10.104,
@@ -468,7 +468,7 @@
     "13/82": -8.806,
     "15/64": -6.078,
     "31/64": -0.56,
-    "5/132": -8.084,
+    "5/132": -8.083,
     "8/214": -10.833
    },
    "edition_stamp": 0.9197,
@@ -477,9 +477,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 838,
+    "inliers": 840,
     "scan_features": 2998,
-    "box_error": 0.0505070798099041
+    "box_error": 0.05057554692029953
    },
    "quality": "sure",
    "label": {
@@ -532,7 +532,7 @@
      "number": "17/64",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23748",
+     "same_card": "c23762",
      "release": "r640",
      "artwork_group": "a497",
      "release_date": "1999-06-16",
@@ -549,7 +549,7 @@
      "number": "1/64",
      "catalog": "english",
      "language": "en",
-     "same_card": "c17149",
+     "same_card": "c17162",
      "release": "r640",
      "artwork_group": "a497",
      "release_date": "1999-06-16",
@@ -602,7 +602,7 @@
      "number": "014/034",
      "catalog": "english",
      "language": "en",
-     "same_card": "c17232",
+     "same_card": "c17245",
      "release": "r691",
      "artwork_group": "a497",
      "release_date": "2023-11-17",
@@ -612,7 +612,7 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.7446823933900033
+    "confidence": 0.7446796294154554
    },
    "pick": {
     "print": "english/jungle/17",
@@ -622,7 +622,7 @@
     "english/jungle/17": 0.0,
     "english/jungle/1": -0.0,
     "english/base-set-2/5": -0.0,
-    "english/pokemon-tcg-classic-charizard/014": -0.891
+    "english/pokemon-tcg-classic-charizard/014": -0.8904
    },
    "numfit": {
     "014/034": -9.697,
@@ -641,9 +641,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 1054,
+    "inliers": 1041,
     "scan_features": 3000,
-    "box_error": 0.03845275193452835
+    "box_error": 0.03844024986028671
    },
    "quality": "sure",
    "label": {
@@ -696,30 +696,12 @@
      "number": "30/64",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23761",
+     "same_card": "c23775",
      "release": "r640",
      "artwork_group": "a519",
      "release_date": "1999-06-16",
      "sim": 0.9748,
      "picture": "https://img.cardcorpus.com/s1/960/072bddb289ff6e8902b7ea185b27d282.avif"
-    },
-    {
-     "handle": "3d458e7c467f4c3130496f158e72aa99",
-     "print": "english/jungle/14",
-     "set": "english/jungle",
-     "card": "14",
-     "name": "Victreebel",
-     "set_name": "Jungle",
-     "number": "14/64",
-     "catalog": "english",
-     "language": "en",
-     "same_card": "c17165",
-     "release": "r640",
-     "artwork_group": "a519",
-     "release_date": "1999-06-16",
-     "sim": 0.9047,
-     "variant": "unlimited-holo-no-set-symbol",
-     "picture": "https://img.cardcorpus.com/s1/960/3d458e7c467f4c3130496f158e72aa99.avif"
     },
     {
      "handle": "2fcb22b7b1a6f63b2d5feb48225aeec6",
@@ -739,6 +721,24 @@
      "picture": "https://img.cardcorpus.com/s1/960/2fcb22b7b1a6f63b2d5feb48225aeec6.avif"
     },
     {
+     "handle": "3d458e7c467f4c3130496f158e72aa99",
+     "print": "english/jungle/14",
+     "set": "english/jungle",
+     "card": "14",
+     "name": "Victreebel",
+     "set_name": "Jungle",
+     "number": "14/64",
+     "catalog": "english",
+     "language": "en",
+     "same_card": "c17178",
+     "release": "r640",
+     "artwork_group": "a519",
+     "release_date": "1999-06-16",
+     "sim": 0.9047,
+     "variant": "unlimited-holo-no-set-symbol",
+     "picture": "https://img.cardcorpus.com/s1/960/3d458e7c467f4c3130496f158e72aa99.avif"
+    },
+    {
      "handle": "fc8251473e06dcb1b1ae450c9b7b3dcf",
      "print": "english/jungle/10",
      "set": "english/jungle",
@@ -748,7 +748,7 @@
      "number": "10/64",
      "catalog": "english",
      "language": "en",
-     "same_card": "c17180",
+     "same_card": "c17193",
      "release": "r640",
      "artwork_group": "a552",
      "release_date": "1999-06-16",
@@ -776,7 +776,7 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.9575788689974842
+    "confidence": 0.9575789917031091
    },
    "pick": {
     "print": "english/jungle/30",
@@ -784,7 +784,7 @@
    },
    "verify": {
     "english/jungle/30": 0.0,
-    "english/base-set-2/32": -0.3393,
+    "english/base-set-2/32": -0.337,
     "english/jungle/14": -0.0
    },
    "numfit": {
@@ -803,9 +803,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 1068,
+    "inliers": 1059,
     "scan_features": 3000,
-    "box_error": 0.05305859446525574
+    "box_error": 0.05305705592036247
    },
    "quality": "sure",
    "label": {
@@ -858,7 +858,7 @@
      "number": "26/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23568",
+     "same_card": "c23582",
      "release": "r626",
      "artwork_group": "a9",
      "release_date": "1999-10-10",
@@ -876,7 +876,7 @@
      "number": "11/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c16299",
+     "same_card": "c16312",
      "release": "r626",
      "artwork_group": "a9",
      "release_date": "1999-10-10",
@@ -910,7 +910,7 @@
      "number": "7/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c16310",
+     "same_card": "c16323",
      "release": "r626",
      "artwork_group": "a541",
      "release_date": "1999-10-10",
@@ -927,7 +927,7 @@
      "number": "8/132",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23605",
+     "same_card": "c23619",
      "release": "r633",
      "artwork_group": "a180",
      "release_date": "2000-08-14",
@@ -938,7 +938,7 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.6196370606523125
+    "confidence": 0.6196356577246533
    },
    "pick": {
     "print": "english/fossil/26",
@@ -947,9 +947,9 @@
    "verify": {
     "english/fossil/26": 0.0,
     "english/fossil/11": -0.0,
-    "english/legendary-collection/28": -0.8037,
-    "english/sv-black-star-promos/153": -0.8855,
-    "english/ex-firered-leafgreen/27": -0.8881
+    "english/legendary-collection/28": -0.0,
+    "english/sv-black-star-promos/153": -0.8996,
+    "english/ex-firered-leafgreen/27": -0.9032
    },
    "numfit": {
     "11/62": -6.231,
@@ -966,9 +966,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 1006,
-    "scan_features": 3000,
-    "box_error": 0.04144735261797905
+    "inliers": 1015,
+    "scan_features": 3001,
+    "box_error": 0.041497617959976196
    },
    "quality": "sure",
    "label": {
@@ -1021,7 +1021,7 @@
      "number": "23/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23565",
+     "same_card": "c23579",
      "release": "r626",
      "artwork_group": "a534",
      "release_date": "1999-10-10",
@@ -1038,7 +1038,7 @@
      "number": "8/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c16307",
+     "same_card": "c16320",
      "release": "r626",
      "artwork_group": "a534",
      "release_date": "1999-10-10",
@@ -1100,7 +1100,7 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.9810195683053774
+    "confidence": 0.9810196200060527
    },
    "pick": {
     "print": "english/fossil/23",
@@ -1109,7 +1109,7 @@
    "verify": {
     "english/fossil/23": 0.0,
     "english/fossil/8": -0.0,
-    "english/legendary-collection/25": -0.8576
+    "english/legendary-collection/25": -0.8552
    },
    "numfit": {
     "1/102": -7.154,
@@ -1124,9 +1124,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 842,
-    "scan_features": 2692,
-    "box_error": 0.042970623821020126
+    "inliers": 848,
+    "scan_features": 2712,
+    "box_error": 0.04300301522016525
    },
    "quality": "sure",
    "label": {
@@ -1179,7 +1179,7 @@
      "number": "29/64",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23760",
+     "same_card": "c23774",
      "release": "r640",
      "artwork_group": "a509",
      "release_date": "1999-06-16",
@@ -1197,7 +1197,7 @@
      "number": "13/64",
      "catalog": "english",
      "language": "en",
-     "same_card": "c17158",
+     "same_card": "c17171",
      "release": "r640",
      "artwork_group": "a509",
      "release_date": "1999-06-16",
@@ -1232,7 +1232,7 @@
      "number": "14/106",
      "catalog": "english",
      "language": "en",
-     "same_card": "c11433",
+     "same_card": "c11446",
      "release": "r630",
      "artwork_group": "a486",
      "release_date": "2008-02-13",
@@ -1249,7 +1249,7 @@
      "number": "52/97",
      "catalog": "english",
      "language": "en",
-     "same_card": "c18264",
+     "same_card": "c18278",
      "release": "r605",
      "artwork_group": "a1616",
      "release_date": "2003-11-24",
@@ -1260,7 +1260,7 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.9424271717332582
+    "confidence": 0.9424266034039094
    },
    "pick": {
     "print": "english/jungle/29",
@@ -1268,7 +1268,7 @@
    },
    "verify": {
     "english/jungle/29": 0.0,
-    "english/base-set-2/31": -0.5631,
+    "english/base-set-2/31": -0.5575,
     "english/jungle/13": -0.0
    },
    "numfit": {
@@ -1287,9 +1287,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 990,
-    "scan_features": 3000,
-    "box_error": 0.05477125570178032
+    "inliers": 1003,
+    "scan_features": 3001,
+    "box_error": 0.05496291443705559
    },
    "quality": "sure",
    "label": {
@@ -1342,7 +1342,7 @@
      "number": "20/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23562",
+     "same_card": "c23576",
      "release": "r626",
      "artwork_group": "a533",
      "release_date": "1999-10-10",
@@ -1360,7 +1360,7 @@
      "number": "5/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c16306",
+     "same_card": "c16319",
      "release": "r626",
      "artwork_group": "a533",
      "release_date": "1999-10-10",
@@ -1395,7 +1395,7 @@
      "number": "34/112",
      "catalog": "english",
      "language": "en",
-     "same_card": "c12720",
+     "same_card": "c12733",
      "release": "r608",
      "artwork_group": "a29",
      "release_date": "2004-09-01",
@@ -1412,7 +1412,7 @@
      "number": "108/112",
      "catalog": "english",
      "language": "en",
-     "same_card": "c12721",
+     "same_card": "c12734",
      "release": "r608",
      "artwork_group": "a2977",
      "release_date": "2004-09-01",
@@ -1422,16 +1422,16 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.9245394281866566
+    "confidence": 0.9245388749115445
    },
    "pick": {
     "print": "english/fossil/20",
     "margin": 0.1145
    },
    "verify": {
-    "english/fossil/20": 0.6749,
-    "english/fossil/5": -0.6749,
-    "english/legendary-collection/11": -0.7466
+    "english/fossil/20": 0.6655,
+    "english/fossil/5": -0.6655,
+    "english/legendary-collection/11": -0.7386
    },
    "numfit": {
     "108/112": -9.107,
@@ -1448,9 +1448,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 762,
+    "inliers": 784,
     "scan_features": 3000,
-    "box_error": 0.045292023569345474
+    "box_error": 0.04521559923887253
    },
    "quality": "sure",
    "label": {
@@ -1483,7 +1483,7 @@
     ]
    ],
    "conf": 0.796,
-   "back_sim": 0.0018,
+   "back_sim": 0.0017,
    "orient_p": 0.9999,
    "number_read": {
     "text": "29/62",
@@ -1503,7 +1503,7 @@
      "number": "29/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23571",
+     "same_card": "c23585",
      "release": "r626",
      "artwork_group": "a14",
      "release_date": "1999-10-10",
@@ -1521,7 +1521,7 @@
      "number": "14/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c16286",
+     "same_card": "c16299",
      "release": "r626",
      "artwork_group": "a14",
      "release_date": "1999-10-10",
@@ -1556,7 +1556,7 @@
      "number": "83/82",
      "catalog": "english",
      "language": "en",
-     "same_card": "c11013",
+     "same_card": "c11026",
      "release": "r729",
      "artwork_group": "a3443",
      "release_date": "2000-04-24",
@@ -1573,7 +1573,7 @@
      "number": "25/132",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23616",
+     "same_card": "c23630",
      "release": "r633",
      "artwork_group": "a153",
      "release_date": "2000-08-14",
@@ -1583,7 +1583,7 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.9691821925860676
+    "confidence": 0.9691823575941014
    },
    "verify": {
     "english/fossil/29": 0.0,
@@ -1603,9 +1603,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 792,
-    "scan_features": 2908,
-    "box_error": 0.03797902539372444
+    "inliers": 777,
+    "scan_features": 2871,
+    "box_error": 0.03797340765595436
    },
    "quality": "sure",
    "label": {
@@ -1658,7 +1658,7 @@
      "number": "32/64",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23763",
+     "same_card": "c23777",
      "release": "r640",
      "artwork_group": "a1198",
      "release_date": "1999-06-16",
@@ -1676,7 +1676,7 @@
      "number": "16/64",
      "catalog": "english",
      "language": "en",
-     "same_card": "c17151",
+     "same_card": "c17164",
      "release": "r640",
      "artwork_group": "a1198",
      "release_date": "1999-06-16",
@@ -1711,7 +1711,7 @@
      "number": "62/111",
      "catalog": "english",
      "language": "en",
-     "same_card": "c13285",
+     "same_card": "c13298",
      "release": "r669",
      "artwork_group": "a547",
      "release_date": "2000-12-16",
@@ -1728,7 +1728,7 @@
      "number": "34/168",
      "catalog": "english",
      "language": "en",
-     "same_card": "c6835",
+     "same_card": "c6845",
      "release": "r580",
      "artwork_group": "a2390",
      "release_date": "2018-08-03",
@@ -1738,7 +1738,7 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.9741135166151934
+    "confidence": 0.9741134983751233
    },
    "pick": {
     "print": "english/jungle/32",
@@ -1748,7 +1748,7 @@
     "english/jungle/32": 0.0,
     "english/jungle/16": -0.0,
     "english/base-set-2/19": -0.0,
-    "english/paldean-fates/147": -0.8743
+    "english/paldean-fates/147": -0.867
    },
    "numfit": {
     "147/091": -11.663,
@@ -1765,9 +1765,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 903,
-    "scan_features": 2897,
-    "box_error": 0.04989546164870262
+    "inliers": 888,
+    "scan_features": 2882,
+    "box_error": 0.049938105046749115
    },
    "quality": "sure",
    "label": {
@@ -1820,7 +1820,7 @@
      "number": "21/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c23563",
+     "same_card": "c23577",
      "release": "r626",
      "artwork_group": "a29",
      "release_date": "1999-10-10",
@@ -1838,7 +1838,7 @@
      "number": "6/62",
      "catalog": "english",
      "language": "en",
-     "same_card": "c16305",
+     "same_card": "c16318",
      "release": "r626",
      "artwork_group": "a29",
      "release_date": "1999-10-10",
@@ -1890,7 +1890,7 @@
      "number": "DP50",
      "catalog": "english",
      "language": "en",
-     "same_card": "c16993",
+     "same_card": "c17006",
      "release": "r593",
      "artwork_group": "a3153",
      "release_date": "2007-05-01",
@@ -1900,16 +1900,16 @@
    ],
    "language_guess": {
     "language": "en",
-    "confidence": 0.8015030369820311
+    "confidence": 0.801502619894774
    },
    "pick": {
     "print": "english/fossil/21",
     "margin": 0.3278
    },
    "verify": {
-    "english/fossil/21": -0.1387,
-    "english/fossil/6": 0.1387,
-    "english/legendary-collection/46": -0.6396
+    "english/fossil/21": -0.1313,
+    "english/fossil/6": 0.1313,
+    "english/legendary-collection/46": -0.64
    },
    "numfit": {
     "1/102": -3.234,
@@ -1924,9 +1924,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 820,
-    "scan_features": 2672,
-    "box_error": 0.0493449866771698
+    "inliers": 815,
+    "scan_features": 2668,
+    "box_error": 0.049366291612386703
    },
    "quality": "sure",
    "label": {

@@ -44,7 +44,7 @@
      "number": "058/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23000",
+     "same_card": "c23011",
      "release": "r756",
      "artwork_group": "a695",
      "release_date": "2026-09-16",
@@ -61,7 +61,7 @@
      "number": "058/103",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c23000",
+     "same_card": "c23011",
      "release": "r758",
      "artwork_group": "a695",
      "release_date": "2026-09-16",
@@ -78,7 +78,7 @@
      "number": "010/106",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c13381",
+     "same_card": "c13395",
      "release": "r281",
      "artwork_group": "a1543",
      "release_date": "2005-04-08",
@@ -95,7 +95,7 @@
      "number": "038/078",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c12018",
+     "same_card": "c12031",
      "release": "r235",
      "artwork_group": "a1449",
      "release_date": "2015-03-14",
@@ -123,15 +123,15 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9489117307851676
+    "confidence": 0.9489116527250744
    },
    "pick": {
     "print": "japanese/30th-celebration/058",
     "margin": 0.4439
    },
    "verify": {
-    "japanese/30th-celebration/058": 0.8378,
-    "zh-hans/30th-celebration/058": -0.8378
+    "japanese/30th-celebration/058": 0.8421,
+    "zh-hans/30th-celebration/058": -0.8421
    },
    "numfit": {
     "010/106": -6.98,
@@ -150,9 +150,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 701,
-    "scan_features": 2138,
-    "box_error": 0.017592862248420715
+    "inliers": 718,
+    "scan_features": 2122,
+    "box_error": 0.017610933631658554
    },
    "quality": "sure",
    "label": {
@@ -205,11 +205,11 @@
      "number": "065/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23011",
+     "same_card": "c23022",
      "release": "r756",
      "artwork_group": "a117",
      "release_date": "2026-09-16",
-     "sim": 0.8944,
+     "sim": 0.8943,
      "picture": "https://img.cardcorpus.com/s1/960/fc445aac75ee43362bb05e249664fd5c.avif"
     },
     {
@@ -222,7 +222,7 @@
      "number": "065/103",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c23011",
+     "same_card": "c23022",
      "release": "r758",
      "artwork_group": "a117",
      "release_date": "2026-09-16",
@@ -239,7 +239,7 @@
      "number": "098/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23065",
+     "same_card": "c23076",
      "release": "r756",
      "artwork_group": "a2530",
      "release_date": "2026-09-16",
@@ -256,11 +256,11 @@
      "number": "144/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c22942",
+     "same_card": "c22953",
      "release": "r756",
      "artwork_group": "a3310",
      "release_date": "2026-09-16",
-     "sim": 0.6122,
+     "sim": 0.6123,
      "picture": "https://img.cardcorpus.com/s1/960/3e0800efcca761bd1af6b5e05614d13e.avif"
     },
     {
@@ -273,25 +273,25 @@
      "number": "8/34",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c16376",
+     "same_card": "c16389",
      "release": "r380",
      "artwork_group": "a2510",
      "release_date": "2012-04-20",
-     "sim": 0.6297,
+     "sim": 0.6298,
      "picture": "https://img.cardcorpus.com/s1/960/51da2459588c5f3ba02f45c916ca2204.avif"
     }
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9247095371970119
+    "confidence": 0.9247678673279126
    },
    "pick": {
     "print": "japanese/30th-celebration/065",
-    "margin": 0.4775
+    "margin": 0.4776
    },
    "verify": {
-    "japanese/30th-celebration/065": 0.765,
-    "zh-hans/30th-celebration/065": -0.765
+    "japanese/30th-celebration/065": 0.7643,
+    "zh-hans/30th-celebration/065": -0.7643
    },
    "numfit": {
     "006/040": -9.838,
@@ -300,8 +300,8 @@
     "098/103": -6.877,
     "138/742": -12.886,
     "144/103": -6.194,
-    "324/742": -14.211,
-    "8/34": -9.158,
+    "324/742": -14.207,
+    "8/34": -9.157,
     "65/103": -0.139
    },
    "edition_stamp": 0.4066,
@@ -310,9 +310,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 600,
-    "scan_features": 2407,
-    "box_error": 0.04097043350338936
+    "inliers": 602,
+    "scan_features": 2392,
+    "box_error": 0.04083606228232384
    },
    "quality": "sure",
    "label": {
@@ -365,7 +365,7 @@
      "number": "068/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23014",
+     "same_card": "c23025",
      "release": "r756",
      "artwork_group": "a123",
      "release_date": "2026-09-16",
@@ -382,7 +382,7 @@
      "number": "068/103",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c23014",
+     "same_card": "c23025",
      "release": "r758",
      "artwork_group": "a123",
      "release_date": "2026-09-16",
@@ -399,7 +399,7 @@
      "number": "049/067",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c4594",
+     "same_card": "c4604",
      "release": "r181",
      "artwork_group": "a1091",
      "release_date": "2021-07-09",
@@ -416,7 +416,7 @@
      "number": "323/414",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c4594",
+     "same_card": "c4604",
      "release": "r472",
      "artwork_group": "a1091",
      "release_date": "2021-12-17",
@@ -433,7 +433,7 @@
      "number": "052/086",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c16087",
+     "same_card": "c16100",
      "release": "r368",
      "artwork_group": "a2399",
      "release_date": "2005-06-30",
@@ -443,15 +443,15 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.947818910319163
+    "confidence": 0.9478190394777606
    },
    "pick": {
     "print": "japanese/30th-celebration/068",
     "margin": 0.3345
    },
    "verify": {
-    "japanese/30th-celebration/068": 0.8111,
-    "zh-hans/30th-celebration/068": -0.8111
+    "japanese/30th-celebration/068": 0.812,
+    "zh-hans/30th-celebration/068": -0.812
    },
    "numfit": {
     "007/081": -11.083,
@@ -470,9 +470,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 809,
-    "scan_features": 2290,
-    "box_error": 0.0157455001026392
+    "inliers": 811,
+    "scan_features": 2301,
+    "box_error": 0.01585744135081768
    },
    "quality": "sure",
    "label": {
@@ -525,7 +525,7 @@
      "number": "064/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23010",
+     "same_card": "c23021",
      "release": "r756",
      "artwork_group": "a116",
      "release_date": "2026-09-16",
@@ -542,7 +542,7 @@
      "number": "064/103",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c23010",
+     "same_card": "c23021",
      "release": "r758",
      "artwork_group": "a116",
      "release_date": "2026-09-16",
@@ -559,7 +559,7 @@
      "number": "005/040",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c22923",
+     "same_card": "c22934",
      "release": "r873",
      "artwork_group": "a12",
      "release_date": "2026-09-16",
@@ -576,7 +576,7 @@
      "number": "098/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23065",
+     "same_card": "c23076",
      "release": "r756",
      "artwork_group": "a2530",
      "release_date": "2026-09-16",
@@ -593,7 +593,7 @@
      "number": "005/040",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c22923",
+     "same_card": "c22934",
      "release": "r786",
      "artwork_group": "a12",
      "release_date": "2026-09-16",
@@ -603,12 +603,12 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9286780159694084
+    "confidence": 0.9286781475909898
    },
    "verify": {
-    "japanese/30th-celebration/064": 0.818,
-    "zh-hans/30th-celebration/064": -0.8305,
-    "english/30th-celebration/078": -0.818
+    "japanese/30th-celebration/064": 0.8175,
+    "zh-hans/30th-celebration/064": -0.8306,
+    "english/30th-celebration/078": -0.8175
    },
    "numfit": {
     "005/040": -9.155,
@@ -625,9 +625,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 511,
-    "scan_features": 1753,
-    "box_error": 0.01188675221055746
+    "inliers": 518,
+    "scan_features": 1759,
+    "box_error": 0.011965712532401085
    },
    "quality": "unsure",
    "decided": true,
@@ -681,7 +681,7 @@
      "number": "080/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23039",
+     "same_card": "c23050",
      "release": "r756",
      "artwork_group": "a2165",
      "release_date": "2026-09-16",
@@ -698,7 +698,7 @@
      "number": "080/103",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c23039",
+     "same_card": "c23050",
      "release": "r758",
      "artwork_group": "a2165",
      "release_date": "2026-09-16",
@@ -715,7 +715,7 @@
      "number": "052/071",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c17106",
+     "same_card": "c17119",
      "release": "r404",
      "artwork_group": "a2268",
      "release_date": "2022-06-17",
@@ -732,7 +732,7 @@
      "number": "146/190",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c18726",
+     "same_card": "c18739",
      "release": "r449",
      "artwork_group": "a628",
      "release_date": "2020-11-20",
@@ -749,7 +749,7 @@
      "number": "058/070",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c3236",
+     "same_card": "c3246",
      "release": "r248",
      "artwork_group": "a628",
      "release_date": "2020-04-24",
@@ -759,20 +759,20 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9610829715495951
+    "confidence": 0.9610829744494636
    },
    "verify": {
-    "japanese/30th-celebration/080": 0.719,
-    "zh-hans/30th-celebration/080": -0.719
+    "japanese/30th-celebration/080": 0.72,
+    "zh-hans/30th-celebration/080": -0.72
    },
    "numfit": {
+    "024/038": -10.598,
     "032/059": -9.746,
     "052/071": -12.076,
     "058/070": -11.462,
     "078/086": -11.039,
     "080/103": -0.102,
     "087/100": -8.407,
-    "122/165": -10.006,
     "146/190": -9.2,
     "604/742": -17.523,
     "80/103": -0.102
@@ -783,9 +783,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 1079,
-    "scan_features": 3001,
-    "box_error": 0.016252301633358
+    "inliers": 1088,
+    "scan_features": 3000,
+    "box_error": 0.016169121488928795
    },
    "quality": "sure",
    "label": {
@@ -838,7 +838,7 @@
      "number": "084/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23043",
+     "same_card": "c23054",
      "release": "r756",
      "artwork_group": "a129",
      "release_date": "2026-09-16",
@@ -855,7 +855,7 @@
      "number": "084/103",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c23043",
+     "same_card": "c23054",
      "release": "r758",
      "artwork_group": "a129",
      "release_date": "2026-09-16",
@@ -872,7 +872,7 @@
      "number": "144/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c22942",
+     "same_card": "c22953",
      "release": "r756",
      "artwork_group": "a3310",
      "release_date": "2026-09-16",
@@ -889,7 +889,7 @@
      "number": "119/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23088",
+     "same_card": "c23099",
      "release": "r756",
      "artwork_group": "a2035",
      "release_date": "2026-09-16",
@@ -906,7 +906,7 @@
      "number": "133/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23102",
+     "same_card": "c23113",
      "release": "r756",
      "artwork_group": "a1921",
      "release_date": "2026-09-16",
@@ -916,16 +916,16 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9501447915545654
+    "confidence": 0.950144709372005
    },
    "pick": {
     "print": "japanese/30th-celebration/084",
     "margin": 0.7903
    },
    "verify": {
-    "japanese/30th-celebration/084": 0.8188,
-    "zh-hans/30th-celebration/084": -0.8279,
-    "english/30th-celebration/105": -0.8188
+    "japanese/30th-celebration/084": 0.8199,
+    "zh-hans/30th-celebration/084": -0.8297,
+    "english/30th-celebration/105": -0.8199
    },
    "numfit": {
     "010/021": -9.514,
@@ -945,9 +945,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 914,
+    "inliers": 903,
     "scan_features": 3000,
-    "box_error": 0.01084441039711237
+    "box_error": 0.010876208543777466
    },
    "quality": "unsure",
    "decided": true,
@@ -1001,7 +1001,7 @@
      "number": "073/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23020",
+     "same_card": "c23031",
      "release": "r756",
      "artwork_group": "a3365",
      "release_date": "2026-09-16",
@@ -1018,7 +1018,7 @@
      "number": "073/103",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c23020",
+     "same_card": "c23031",
      "release": "r758",
      "artwork_group": "a3365",
      "release_date": "2026-09-16",
@@ -1035,7 +1035,7 @@
      "number": "016/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c22945",
+     "same_card": "c22956",
      "release": "r756",
      "artwork_group": "a2103",
      "release_date": "2026-09-16",
@@ -1052,7 +1052,7 @@
      "number": "096/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23063",
+     "same_card": "c23074",
      "release": "r756",
      "artwork_group": "a3444",
      "release_date": "2026-09-16",
@@ -1069,7 +1069,7 @@
      "number": "025/040",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23060",
+     "same_card": "c23071",
      "release": "r873",
      "artwork_group": "a558",
      "release_date": "2026-09-16",
@@ -1079,38 +1079,38 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9390786400724078
+    "confidence": 0.9390767162565148
    },
    "pick": {
     "print": "japanese/30th-celebration/073",
-    "margin": 0.5508
+    "margin": 0.5509
    },
    "verify": {
-    "japanese/30th-celebration/073": 0.7295,
-    "zh-hans/30th-celebration/073": -0.7295,
-    "english/30th-celebration/087": -0.762
+    "japanese/30th-celebration/073": 0.7284,
+    "zh-hans/30th-celebration/073": -0.7284,
+    "english/30th-celebration/087": -0.7603
    },
    "numfit": {
-    "016/103": -6.01,
+    "016/103": -6.009,
     "025/040": -9.887,
-    "048/091": -9.498,
-    "052/103": -7.832,
-    "065/162": -9.607,
+    "048/091": -9.495,
+    "052/103": -7.834,
+    "065/162": -9.608,
     "067/159": -11.119,
     "073/103": -0.424,
     "087/128": -11.104,
-    "096/103": -9.658,
+    "096/103": -9.655,
     "73/103": -0.424
    },
-   "edition_stamp": 0.4787,
+   "edition_stamp": 0.4788,
    "ecard_reverse": 0.4027,
    "ecard_reading": "dot_code",
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 657,
-    "scan_features": 1637,
-    "box_error": 0.0201997272670269
+    "inliers": 666,
+    "scan_features": 1621,
+    "box_error": 0.02021251618862152
    },
    "quality": "sure",
    "label": {
@@ -1163,7 +1163,7 @@
      "number": "063/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23008",
+     "same_card": "c23019",
      "release": "r756",
      "artwork_group": "a115",
      "release_date": "2026-09-16",
@@ -1180,7 +1180,7 @@
      "number": "063/103",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c23008",
+     "same_card": "c23019",
      "release": "r758",
      "artwork_group": "a115",
      "release_date": "2026-09-16",
@@ -1197,7 +1197,7 @@
      "number": "067/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23013",
+     "same_card": "c23024",
      "release": "r756",
      "artwork_group": "a1455",
      "release_date": "2026-09-16",
@@ -1214,7 +1214,7 @@
      "number": "141/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23044",
+     "same_card": "c23055",
      "release": "r756",
      "artwork_group": "a2590",
      "release_date": "2026-09-16",
@@ -1231,7 +1231,7 @@
      "number": "033/040",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c24580",
+     "same_card": "c24596",
      "release": "r873",
      "artwork_group": "a865",
      "release_date": "2026-09-16",
@@ -1241,16 +1241,16 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9551115042436267
+    "confidence": 0.9551114246647509
    },
    "pick": {
     "print": "japanese/30th-celebration/063",
     "margin": 0.5996
    },
    "verify": {
-    "japanese/30th-celebration/063": 0.852,
-    "zh-hans/30th-celebration/063": -0.8643,
-    "english/30th-celebration/076": -0.852
+    "japanese/30th-celebration/063": 0.858,
+    "zh-hans/30th-celebration/063": -0.8613,
+    "english/30th-celebration/076": -0.858
    },
    "numfit": {
     "030/040": -11.474,
@@ -1270,9 +1270,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 604,
-    "scan_features": 2160,
-    "box_error": 0.021784286946058273
+    "inliers": 593,
+    "scan_features": 2165,
+    "box_error": 0.021729854866862297
    },
    "quality": "sure",
    "label": {
@@ -1305,7 +1305,7 @@
     ]
    ],
    "conf": 0.786,
-   "back_sim": -0.0423,
+   "back_sim": -0.0424,
    "orient_p": 0.9967,
    "number_read": {
     "text": "053/103",
@@ -1325,7 +1325,7 @@
      "number": "053/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c22993",
+     "same_card": "c23004",
      "release": "r756",
      "artwork_group": "a840",
      "release_date": "2026-09-16",
@@ -1342,7 +1342,7 @@
      "number": "053/103",
      "catalog": "zh-hans",
      "language": "zh-Hans",
-     "same_card": "c22993",
+     "same_card": "c23004",
      "release": "r758",
      "artwork_group": "a840",
      "release_date": "2026-09-16",
@@ -1359,11 +1359,11 @@
      "number": "003/100",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c8815",
+     "same_card": "c8827",
      "release": "r305",
      "artwork_group": "a936",
      "release_date": "2020-06-05",
-     "sim": 0.6677,
+     "sim": 0.6676,
      "picture": "https://img.cardcorpus.com/s1/960/bd511a03597cc2549bc3eb28756c2fed.avif"
     },
     {
@@ -1376,11 +1376,11 @@
      "number": "091/103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c23054",
+     "same_card": "c23065",
      "release": "r756",
      "artwork_group": "a2035",
      "release_date": "2026-09-16",
-     "sim": 0.6265,
+     "sim": 0.6266,
      "picture": "https://img.cardcorpus.com/s1/960/d4eb2e5af53dee43ebbaeb659d528caf.avif"
     },
     {
@@ -1393,7 +1393,7 @@
      "number": "061/100",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c5429",
+     "same_card": "c5439",
      "release": "r326",
      "artwork_group": "a2159",
      "release_date": "2022-07-15",
@@ -1403,28 +1403,28 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9412547528048898
+    "confidence": 0.9412602002259385
    },
    "pick": {
     "print": "japanese/30th-celebration/053",
     "margin": 0.4243
    },
    "verify": {
-    "japanese/30th-celebration/053": 0.8143,
-    "zh-hans/30th-celebration/053": -0.822,
-    "japanese/2023-pokemon-world-championships-yokohama-deck-pikachu/009": -0.8163,
-    "japanese/scarlet-violet-promos/005": -0.8143,
-    "english/30th-celebration/062": -0.8372
+    "japanese/30th-celebration/053": 0.8109,
+    "zh-hans/30th-celebration/053": -0.8152,
+    "japanese/2023-pokemon-world-championships-yokohama-deck-pikachu/009": -0.8153,
+    "japanese/scarlet-violet-promos/005": -0.8109,
+    "english/30th-celebration/062": -0.834
    },
    "numfit": {
     "003/100": -7.246,
-    "007/072": -11.434,
+    "007/072": -11.433,
     "009/030": -10.119,
     "053/103": -0.117,
-    "061/100": -9.085,
+    "061/100": -9.084,
     "062/128": -9.845,
     "091/103": -9.27,
-    "283/742": -18.343,
+    "283/742": -18.341,
     "53/103": -0.117
    },
    "edition_stamp": 0.5113,
@@ -1433,9 +1433,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 625,
-    "scan_features": 2092,
-    "box_error": 0.026002705097198486
+    "inliers": 640,
+    "scan_features": 2084,
+    "box_error": 0.02595367282629013
    },
    "quality": "sure",
    "label": {
@@ -1481,7 +1481,7 @@
     "number": "92/111",
     "catalog": "english",
     "language": "en",
-    "same_card": "c13352",
+    "same_card": "c13366",
     "release": "r669",
     "artwork_group": "a3742",
     "release_date": "2000-12-16",
@@ -1520,11 +1520,11 @@
     "number": "89/100",
     "catalog": "english",
     "language": "en",
-    "same_card": "c14363",
+    "same_card": "c14378",
     "release": "r723",
     "artwork_group": "a3934",
     "release_date": "2008-11-05",
-    "sim": 0.6906,
+    "sim": 0.6907,
     "picture": "https://img.cardcorpus.com/s1/960/e8ffb2a75157fd3c2570930591670aff.avif"
    }
   }

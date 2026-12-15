@@ -47,22 +47,6 @@ A binder page of nine vintage Japanese Southern Islands holo cards.
 | 8 | [Primeape](https://pokemon.cardcorpus.com/v1/sets/japanese/southern-islands.json) | Southern Islands | No. 057 | 0.967 |
 | 9 | [Marill](https://pokemon.cardcorpus.com/v1/sets/japanese/southern-islands.json) | Southern Islands |  | 0.957 |
 
-## english-prismatic-evolutions.jpg
-
-A binder page of modern English Prismatic Evolutions cards with one Japanese card.
-
-| # | card | set | number | similarity |
-|---|---|---|---|---|
-| 1 | [Leafeon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 005/131 | 0.922 |
-| 2 | [Vaporeon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 022/131 | 0.957 |
-| 3 | [Glaceon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 025/131 | 0.944 |
-| 4 | [Jolteon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 029/131 | 0.955 |
-| 5 | [Espeon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 033/131 | 0.957 |
-| 6 | [Sylveon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 040/131 | 0.981 |
-| 7 | [Umbreon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 059/131 | 0.943 |
-| 8 | [Goldeen](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 020/131 | 0.945 |
-| 9 | [Diglett](https://pokemon.cardcorpus.com/v1/sets/japanese/double-blaze.json) | ダブルブレイズ | 043/095 | 0.948 |
-
 ## japanese-modern.jpg
 
 A binder page of nine modern Japanese holo cards from a 30th anniversary set.
@@ -79,6 +63,22 @@ A binder page of nine modern Japanese holo cards from a 30th anniversary set.
 | 8 | [Xerneas](https://pokemon.cardcorpus.com/v1/sets/japanese/30th-celebration.json) | 30th CELEBRATION | 063/103 | 0.926 |
 | 9 | [Miraidon](https://pokemon.cardcorpus.com/v1/sets/japanese/30th-celebration.json) | 30th CELEBRATION | 053/103 | 0.923 |
 
+## english-prismatic-evolutions.jpg
+
+A binder page of modern English Prismatic Evolutions cards with one Japanese card.
+
+| # | card | set | number | similarity |
+|---|---|---|---|---|
+| 1 | [Leafeon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 005/131 | 0.922 |
+| 2 | [Vaporeon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 022/131 | 0.957 |
+| 3 | [Glaceon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 025/131 | 0.944 |
+| 4 | [Jolteon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 029/131 | 0.955 |
+| 5 | [Espeon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 033/131 | 0.957 |
+| 6 | [Sylveon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 040/131 | 0.981 |
+| 7 | [Umbreon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 059/131 | 0.943 |
+| 8 | [Goldeen](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 020/131 | 0.945 |
+| 9 | [Diglett](https://pokemon.cardcorpus.com/v1/sets/japanese/double-blaze.json) | ダブルブレイズ | 043/095 | 0.948 |
+
 ## chinese-binder.jpg
 
 A curved binder page of Simplified and Traditional Chinese cards and one Japanese card from a 30th anniversary set.
@@ -93,7 +93,7 @@ A curved binder page of Simplified and Traditional Chinese cards and one Japanes
 | 6 | [Illumise](https://pokemon.cardcorpus.com/v1/sets/japanese/30th-celebration.json) | 30th CELEBRATION | 004/103 | 0.816 |
 | 7 | [Gimmighoul](https://pokemon.cardcorpus.com/v1/sets/zh-hant/30th-celebration.json) | 30th Celebration | 067/103 |  |
 | 8 | [Gholdengo](https://pokemon.cardcorpus.com/v1/sets/zh-hans/30th-celebration.json) | 30周年庆典 | 087/103 | 0.891 |
-| 9 | [Alolan Meowth](https://pokemon.cardcorpus.com/v1/sets/zh-hans/30th-celebration.json) | 30周年庆典 | 075/103 | 0.875 |
+| 9 | [Alolan Meowth](https://pokemon.cardcorpus.com/v1/sets/zh-hans/30th-celebration.json) | 30周年庆典 | 075/103 | 0.874 |
 
 Card 2 is the Traditional Chinese print (zh-hant/30th-celebration/094). With the default languages the scanner picks zh-hans/30th-celebration/094 (0.931), and its language check says it looks Traditional Chinese.
 Card 7 is the Traditional Chinese print (zh-hant/30th-celebration/067). With the default languages the scanner picks zh-hans/30th-celebration/067 (0.927); its language check doesn't flag it.

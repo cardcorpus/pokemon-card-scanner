@@ -44,7 +44,7 @@
      "number": "No. 103",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19036",
+     "same_card": "c19049",
      "release": "r464",
      "artwork_group": "a538",
      "release_date": "1999-07-17",
@@ -61,7 +61,7 @@
      "number": "No. 095",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19035",
+     "same_card": "c19048",
      "release": "r464",
      "artwork_group": "a56",
      "release_date": "1999-07-17",
@@ -96,7 +96,7 @@
      "number": "DPBP#449",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19105",
+     "same_card": "c19118",
      "release": "r466",
      "artwork_group": "a1283",
      "release_date": "2006-11-30",
@@ -114,7 +114,7 @@
      "number": "009/017",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c9442",
+     "same_card": "c9454",
      "release": "r153",
      "artwork_group": "a2151",
      "release_date": "2009-07-08",
@@ -124,7 +124,7 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9531419830485807
+    "confidence": 0.9531417119955312
    },
    "numfit": {
     "006/082": -9.611,
@@ -138,9 +138,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 1033,
-    "scan_features": 2705,
-    "box_error": 0.012701544910669327
+    "inliers": 1039,
+    "scan_features": 2684,
+    "box_error": 0.012670042924582958
    },
    "quality": "sure",
    "label": {
@@ -193,7 +193,7 @@
      "number": null,
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19042",
+     "same_card": "c19055",
      "release": "r464",
      "artwork_group": "a2765",
      "release_date": "1999-07-17",
@@ -244,7 +244,7 @@
      "number": "No. 008",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19027",
+     "same_card": "c19040",
      "release": "r464",
      "artwork_group": "a42",
      "release_date": "1999-07-17",
@@ -261,9 +261,9 @@
      "number": "No. 064",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c18038",
+     "same_card": "c18051",
      "release": "r434",
-     "artwork_group": "a4409",
+     "artwork_group": "a4410",
      "release_date": "1997-11-21",
      "sim": 0.657,
      "picture": "https://img.cardcorpus.com/s1/960/9198aa0ae374d7bc4084ddb808191fe6.avif"
@@ -271,7 +271,7 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9688816680789852
+    "confidence": 0.9688816525457049
    },
    "edition_stamp": 0.4091,
    "ecard_reverse": 0.2872,
@@ -279,9 +279,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 546,
-    "scan_features": 2622,
-    "box_error": 0.013350182212889194
+    "inliers": 540,
+    "scan_features": 2634,
+    "box_error": 0.01328952331095934
    },
    "quality": "sure",
    "label": {
@@ -334,7 +334,7 @@
      "number": "No. 008",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19027",
+     "same_card": "c19040",
      "release": "r464",
      "artwork_group": "a42",
      "release_date": "1999-07-17",
@@ -368,9 +368,9 @@
      "number": "No. 080",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c18046",
+     "same_card": "c18059",
      "release": "r434",
-     "artwork_group": "a4410",
+     "artwork_group": "a4411",
      "release_date": "1997-11-21",
      "sim": 0.7055,
      "picture": "https://img.cardcorpus.com/s1/960/6ad213be5c366bf6a6cd7c1ea87f5a38.avif"
@@ -413,12 +413,12 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9590009135653512
+    "confidence": 0.9590011776122329
    },
    "verify": {
-    "japanese/southern-islands/no-008": 0.7725,
-    "japanese/intro-pack-squirtle/3": -0.7725,
-    "japanese/intro-pack-squirtle/10": -0.7736
+    "japanese/southern-islands/no-008": 0.769,
+    "japanese/intro-pack-squirtle/3": -0.769,
+    "japanese/intro-pack-squirtle/10": -0.7752
    },
    "edition_stamp": 0.4038,
    "ecard_reverse": 0.2475,
@@ -426,9 +426,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 726,
-    "scan_features": 2224,
-    "box_error": 0.019066112115979195
+    "inliers": 719,
+    "scan_features": 2220,
+    "box_error": 0.019028175622224808
    },
    "quality": "sure",
    "label": {
@@ -481,7 +481,7 @@
      "number": "No. 045",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19032",
+     "same_card": "c19045",
      "release": "r464",
      "artwork_group": "a505",
      "release_date": "1999-07-17",
@@ -498,7 +498,7 @@
      "number": "No. 023",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c16284",
+     "same_card": "c16297",
      "release": "r378",
      "artwork_group": "a490",
      "release_date": "1997-06-20",
@@ -515,7 +515,7 @@
      "number": "No. 079",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c13283",
+     "same_card": "c13296",
      "release": "r280",
      "artwork_group": "a526",
      "release_date": "2000-02-04",
@@ -532,7 +532,7 @@
      "number": "No. 048",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c17157",
+     "same_card": "c17170",
      "release": "r405",
      "artwork_group": "a508",
      "release_date": "1997-03-05",
@@ -549,7 +549,7 @@
      "number": "No. 108",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c17173",
+     "same_card": "c17186",
      "release": "r405",
      "artwork_group": "a542",
      "release_date": "1997-03-05",
@@ -559,12 +559,12 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9356048133495349
+    "confidence": 0.9356053257283882
    },
    "verify": {
-    "japanese/southern-islands/no-045": 0.403,
-    "japanese/pokemon-jungle/no-045": -0.403,
-    "english/southern-islands/17": -0.4133
+    "japanese/southern-islands/no-045": 0.3242,
+    "japanese/pokemon-jungle/no-045": -0.3242,
+    "english/southern-islands/17": -0.4067
    },
    "edition_stamp": 0.4645,
    "ecard_reverse": 0.3324,
@@ -572,9 +572,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 572,
+    "inliers": 561,
     "scan_features": 3000,
-    "box_error": 0.04668764770030975
+    "box_error": 0.04670485854148865
    },
    "quality": "sure",
    "label": {
@@ -627,7 +627,7 @@
      "number": "No. 131",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19038",
+     "same_card": "c19051",
      "release": "r464",
      "artwork_group": "a556",
      "release_date": "1999-07-17",
@@ -706,7 +706,7 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9534612322655509
+    "confidence": 0.9534611346556039
    },
    "numfit": {
     "019/059": -9.904,
@@ -719,9 +719,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 753,
-    "scan_features": 2670,
-    "box_error": 0.016762210056185722
+    "inliers": 746,
+    "scan_features": 2649,
+    "box_error": 0.016780756413936615
    },
    "quality": "sure",
    "label": {
@@ -774,7 +774,7 @@
      "number": "No. 108",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19037",
+     "same_card": "c19050",
      "release": "r464",
      "artwork_group": "a542",
      "release_date": "1999-07-17",
@@ -795,7 +795,7 @@
      "release": "r528",
      "artwork_group": "a3",
      "release_date": "1998-03-23",
-     "sim": 0.7662,
+     "sim": 0.7661,
      "picture": "https://img.cardcorpus.com/s1/960/346aede68001fbf7c52d59f7f8701bf3.avif"
     },
     {
@@ -825,7 +825,7 @@
      "number": "No. 045",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19032",
+     "same_card": "c19045",
      "release": "r464",
      "artwork_group": "a505",
      "release_date": "1999-07-17",
@@ -842,7 +842,7 @@
      "number": "No. 050",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c18029",
+     "same_card": "c18042",
      "release": "r434",
      "artwork_group": "a47",
      "release_date": "1997-11-21",
@@ -852,11 +852,11 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9606280362943223
+    "confidence": 0.9606255232805524
    },
    "verify": {
-    "japanese/southern-islands/no-108": 0.8115,
-    "japanese/pokemon-jungle/no-108": -0.8115
+    "japanese/southern-islands/no-108": 0.8125,
+    "japanese/pokemon-jungle/no-108": -0.8125
    },
    "edition_stamp": 0.4581,
    "ecard_reverse": 0.3183,
@@ -864,9 +864,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 860,
-    "scan_features": 2726,
-    "box_error": 0.012508649379014969
+    "inliers": 863,
+    "scan_features": 2744,
+    "box_error": 0.012527304701507092
    },
    "quality": "sure",
    "label": {
@@ -919,7 +919,7 @@
      "number": "No. 073",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19034",
+     "same_card": "c19047",
      "release": "r464",
      "artwork_group": "a521",
      "release_date": "1999-07-17",
@@ -970,9 +970,9 @@
      "number": "No. 055",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c18034",
+     "same_card": "c18047",
      "release": "r434",
-     "artwork_group": "a4484",
+     "artwork_group": "a4485",
      "release_date": "1997-11-21",
      "sim": 0.7129,
      "picture": "https://img.cardcorpus.com/s1/960/b70975eb307573072c3d3b1dad05a391.avif"
@@ -997,7 +997,7 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9514087446562368
+    "confidence": 0.9514085367202473
    },
    "edition_stamp": 0.4045,
    "ecard_reverse": 0.3057,
@@ -1005,9 +1005,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 866,
-    "scan_features": 2827,
-    "box_error": 0.007266783155500889
+    "inliers": 860,
+    "scan_features": 2815,
+    "box_error": 0.007344554178416729
    },
    "quality": "sure",
    "label": {
@@ -1060,7 +1060,7 @@
      "number": "No. 057",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19033",
+     "same_card": "c19046",
      "release": "r464",
      "artwork_group": "a515",
      "release_date": "1999-07-17",
@@ -1094,7 +1094,7 @@
      "number": "No. 020",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19030",
+     "same_card": "c19043",
      "release": "r464",
      "artwork_group": "a40",
      "release_date": "1999-07-17",
@@ -1111,7 +1111,7 @@
      "number": "036/088",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19247",
+     "same_card": "c19260",
      "release": "r468",
      "artwork_group": "a560",
      "release_date": "2002-08-23",
@@ -1139,7 +1139,7 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.9623698732253846
+    "confidence": 0.9623698586354223
    },
    "numfit": {
     "036/088": -11.534,
@@ -1154,9 +1154,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 919,
-    "scan_features": 2983,
-    "box_error": 0.0274361465126276
+    "inliers": 913,
+    "scan_features": 2972,
+    "box_error": 0.02760298177599907
    },
    "quality": "sure",
    "label": {
@@ -1209,7 +1209,7 @@
      "number": null,
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c19041",
+     "same_card": "c19054",
      "release": "r464",
      "artwork_group": "a834",
      "release_date": "1999-07-17",
@@ -1226,7 +1226,7 @@
      "number": "No. 189",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c13321",
+     "same_card": "c13335",
      "release": "r280",
      "artwork_group": "a2232",
      "release_date": "2000-02-04",
@@ -1243,7 +1243,7 @@
      "number": "016/053",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c10047",
+     "same_card": "c10059",
      "release": "r174",
      "artwork_group": "a1755",
      "release_date": "2010-12-17",
@@ -1260,7 +1260,7 @@
      "number": "DPBP#087",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c16136",
+     "same_card": "c16149",
      "release": "r370",
      "artwork_group": "a2765",
      "release_date": "2007-10-26",
@@ -1278,7 +1278,7 @@
      "number": "No. 043",
      "catalog": "japanese",
      "language": "ja",
-     "same_card": "c17152",
+     "same_card": "c17165",
      "release": "r405",
      "artwork_group": "a503",
      "release_date": "1997-03-05",
@@ -1288,12 +1288,12 @@
    ],
    "language_guess": {
     "language": "ja",
-    "confidence": 0.8806077459205454
+    "confidence": 0.8806076445437162
    },
    "verify": {
-    "japanese/southern-islands/marill": 0.23,
-    "japanese/corocoro-comics/marill": -0.23,
-    "japanese/miscellaneous-promos/marill": -0.3624
+    "japanese/southern-islands/marill": 0.2412,
+    "japanese/corocoro-comics/marill": -0.2412,
+    "japanese/miscellaneous-promos/marill": -0.379
    },
    "edition_stamp": 0.3534,
    "ecard_reverse": 0.3137,
@@ -1301,9 +1301,9 @@
    "alignment": {
     "aligned": true,
     "pass": 1,
-    "inliers": 645,
-    "scan_features": 3000,
-    "box_error": 0.019196767359972
+    "inliers": 637,
+    "scan_features": 3001,
+    "box_error": 0.019481778144836426
    },
    "quality": "sure",
    "label": {
