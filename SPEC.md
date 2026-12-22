@@ -329,7 +329,10 @@ or Japanese, Korean, Simplified and Traditional Chinese), and whose `sim`
 is within 0.06 of the pick's. With two or more, the card's language is
 read in up to three steps, each only when the one before is unsure, and the
 first candidate of the same card in the language read goes first
-(`"language": {"language", "why", "corner"}`, `"language_switched": true`):
+(`"language": {"language", "why", "corner"}`, `"language_switched": true`).
+When the final pick is in the language read, every candidate of the same
+card in another language is added to `ruled_out`: the reading settled the
+language, so they are no rivals in `quality`. The steps:
 
 - **The language model** (as in the check above), among the languages in
   play only: its answer when that language holds 0.95 or more of the

@@ -91,6 +91,36 @@ def test_the_language_read_moves_the_pick_to_that_print_of_the_card():
     assert order[0] is FRENCH and out["language_switched"]
 
 
+def test_reading_the_picks_own_language_rules_out_its_other_languages():
+    # An English MEP promo read as English: its French twin is no rival, a reprint in another set still is.
+    from cardcorpus_scanner.scanner import language_ruled_out, match_quality
+    cands = [GYARADOS, FRENCH, REPRINT]
+    read = {"language": {"language": "en", "why": "test"}}
+    assert language_ruled_out(read, cands, cands) == ["base-fr"]
+    sure = dict(GYARADOS, sim=0.95)
+    twin = dict(FRENCH, sim=0.94)
+    assert match_quality([sure, twin], [1.0, 0.9], False, None, set()) == "printing_unclear"
+    assert match_quality([sure, twin], [1.0, 0.9], False, None,
+                         set(language_ruled_out(read, [sure, twin], [sure, twin]))) == "sure"
+
+
+def test_a_reading_of_another_language_or_none_rules_nothing_out():
+    from cardcorpus_scanner.scanner import language_ruled_out
+    cands = [GYARADOS, FRENCH]
+    assert language_ruled_out({"language": {"language": "fr", "why": "test"}}, cands, cands) == []
+    assert language_ruled_out({"language": {"language": None, "why": "test"}}, cands, cands) == []
+    assert language_ruled_out({}, cands, cands, ["x"]) == ["x"]
+
+
+def test_the_other_spanish_is_ruled_out_only_on_the_corners_exact_code():
+    from cardcorpus_scanner.scanner import language_ruled_out
+    spain = dict(GYARADOS, print="es", language="es")
+    latin = dict(GYARADOS, print="es-419", language="es-419")
+    cands = [spain, latin, FRENCH]
+    assert language_ruled_out({"language": {"language": "es", "why": "classifier 0.99"}}, cands, cands) == ["base-fr"]
+    assert language_ruled_out({"language": {"language": "es", "why": "corner MEG ES"}}, cands, cands) == ["es-419", "base-fr"]
+
+
 def test_a_card_with_no_links_is_not_read():
     from cardcorpus_scanner.scanner import languages_in_play
     pick = {"name": "Eevee", "language": "en", "sim": 0.9}

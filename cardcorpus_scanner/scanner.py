@@ -260,6 +260,22 @@ def languages_in_play(cands, pick):
     return languages if len(languages) >= 2 else set()
 
 
+def language_ruled_out(read, ordered, cands, ruled=()):
+    """`ruled` with, when the language step read the final pick's own language, the same card's prints in every
+    other language: the reading settles the language, so they aren't rivals (match_quality). The other Spanish only
+    on the corner's exact code (corner_holds): nothing else tells the two apart. read: read_language's or
+    spanish_corner's {"language": {"language", "why", ...}}."""
+    ruled = list(ruled)
+    reading = read.get("language") or {}
+    found = reading.get("language")
+    if found and ordered and ordered[0].get("language") == found:
+        pick = ordered[0]
+        ruled += [ident(c) for c in cands
+                  if c.get("language") != found and same_card(c, pick) and ident(c) not in ruled
+                  and (found not in SPANISH or c.get("language") not in SPANISH or corner_holds(reading, pick, c))]
+    return ruled
+
+
 def match_quality(ordered, scores, back, likely_wrong, ruled_out, ident=ident):
     """"back", "likely_wrong", "sure", "printing_unclear" (only other prints
     of the same card are close) or "unsure", for candidates in their final
@@ -1314,6 +1330,9 @@ class Scanner:
                 # a later step moved the pick off the language read: the switch didn't hold
                 read = {k: v for k, v in read.items() if k != "language_switched"}
             settled.update(read)
+            ruled = language_ruled_out(read, ordered, d["cands"], settled.get("ruled_out", ()))
+            if ruled:
+                settled["ruled_out"] = ruled
             fused = {id(c): sc for c, sc in zip(d["cands"], scores)}
             quality = match_quality(ordered, [fused.get(id(c), c["sim"]) for c in ordered],
                                     None not in (d["back_sim"], rules["back_sim"]) and d["back_sim"] >= rules["back_sim"],

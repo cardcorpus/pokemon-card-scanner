@@ -1,11 +1,23 @@
 # Changelog
 
+## 1.2.4 (22 December 2026)
+
+**Index.** Rebuilt from the dataset of 22 December 2026: 258,928
+pictures of 216,716 cards, among them its new cards and pictures.
+The models are unchanged; the corner reader knows the printed codes of the
+dataset's new sets.
+
 ## 1.2.3 (16 December 2026)
 
 **Index.** Rebuilt from the dataset of 16 December 2026: 258,632
 pictures of 216,520 cards, among them its new cards and pictures.
 The models are unchanged; the corner reader knows the printed codes of the
 dataset's new sets.
+
+**A language read settles the language.** When the language reader reads
+the pick's own language, the same card's prints in other languages are
+`ruled_out`, so a card read as English is no longer `printing_unclear`
+between its English and French prints.
 
 ## 1.2.2 (15 December 2026)
 
