@@ -72,7 +72,7 @@ A binder page of modern English Prismatic Evolutions cards with one Japanese car
 | 1 | [Leafeon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 005/131 | 0.922 |
 | 2 | [Vaporeon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 022/131 | 0.957 |
 | 3 | [Glaceon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 025/131 | 0.944 |
-| 4 | [Jolteon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 029/131 | 0.955 |
+| 4 | [Jolteon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 029/131 | 0.958 |
 | 5 | [Espeon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 033/131 | 0.957 |
 | 6 | [Sylveon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 040/131 | 0.981 |
 | 7 | [Umbreon](https://pokemon.cardcorpus.com/v1/sets/english/prismatic-evolutions.json) | Prismatic Evolutions | 059/131 | 0.943 |
