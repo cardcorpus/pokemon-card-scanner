@@ -846,7 +846,7 @@
      "picture": "https://img.cardcorpus.com/s1/960/df94dc78a5fb90c725f1acb5f1b4cb41.avif"
     },
     {
-     "handle": "6fd08940f9f5e752b02b0a0c6d5fbbc3",
+     "handle": "ce32c3b6371743889c75461344d2e0a6",
      "print": "japanese/pokemon-card-game-battle-academy/005",
      "set": "japanese/pokemon-card-game-battle-academy",
      "card": "005",
@@ -859,8 +859,9 @@
      "release": "r403",
      "artwork_group": "a816",
      "release_date": "2024-03-08",
-     "sim": 0.5983,
-     "picture": "https://img.cardcorpus.com/s1/960/6fd08940f9f5e752b02b0a0c6d5fbbc3.avif"
+     "sim": 0.6599,
+     "variant": "non-holo-sprigatito-silhouette-stamp",
+     "picture": "https://img.cardcorpus.com/s1/960/ce32c3b6371743889c75461344d2e0a6.avif"
     },
     {
      "handle": "a6acc46c87f35f5a307a646bb14c141f",
