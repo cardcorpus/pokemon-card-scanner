@@ -36,7 +36,7 @@ which when it starts (`scanner ready in ... on mps`). `--device cpu`,
 ONNX Runtime, which gives the same answers about twice as fast as PyTorch:
 each model is converted once, checked against PyTorch, and kept in
 `~/.cache/cardcorpus-scanner/onnx`. `--runtime torch` keeps PyTorch. The first run
-downloads the weights and index from the Hub, about 642 MB, and
+downloads the weights and index from the Hub, about 645 MB, and
 keeps them in the Hugging Face cache.
 
 ## Scan photos
@@ -221,7 +221,7 @@ gives every number.
    possible turns and fingerprinted by the matcher (a fine-tuned DINOv3
    ViT-S/16); an orientation head says which turn is upright.
 3. **Retrieve.** The fingerprint's nearest pictures in the reference
-   index: 310,081 pictures of 223,042 cards.
+   index: 312,616 pictures of 223,056 cards.
 4. **Straighten** the card again at full resolution.
 5. **Read the number.** A small CRNN reads the collector number from the
    bottom of the card.
