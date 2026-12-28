@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.11 (28 December 2026)
+
+**Index.** Rebuilt from the dataset of 28 December 2026: 313,037
+pictures of 223,573 cards. It corrects one picture from 1.2.10:
+the Thai Lost Abyss 125/100 Giratina VSTAR had shown an Arceus VSTAR.
+The models are unchanged.
+
 ## 1.2.10 (28 December 2026)
 
 **Index.** Rebuilt from the dataset of 28 December 2026: 313,038
