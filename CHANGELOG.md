@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.10 (28 December 2026)
+
+**Index.** Rebuilt from the dataset of 28 December 2026: 313,038
+pictures of 223,574 cards, among them its new cards and pictures.
+The models are unchanged; the corner reader knows the printed codes of the
+dataset's new sets.
+
 ## 1.2.9 (25 December 2026)
 
 **Index.** Rebuilt from the dataset of 25 December 2026: 312,652
