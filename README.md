@@ -267,7 +267,7 @@ A binder page of 9 to 12 cards takes about 3.6 s on Apple silicon's GPU
 (`--device mps`, an Apple M6) and about 12.5 s on its CPU.
 
 It knows the cards in the index it was built with (the dataset as of
-29 December 2026). A card released after that isn't in it, and the scanner
+30 December 2026). A card released after that isn't in it, and the scanner
 names the closest card it knows. It reads which print a card is, not its
 condition, and it wasn't tested on cards in graded slabs.
 
