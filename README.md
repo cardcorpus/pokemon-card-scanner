@@ -221,7 +221,7 @@ gives every number.
    possible turns and fingerprinted by the matcher (a fine-tuned DINOv3
    ViT-S/16); an orientation head says which turn is upright.
 3. **Retrieve.** The fingerprint's nearest pictures in the reference
-   index: 313,951 pictures of 223,959 cards.
+   index: 314,071 pictures of 223,963 cards.
 4. **Straighten** the card again at full resolution.
 5. **Read the number.** A small CRNN reads the collector number from the
    bottom of the card.
